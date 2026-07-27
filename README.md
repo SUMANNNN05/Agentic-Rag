@@ -34,9 +34,6 @@ This architecture generalizes well beyond the demo dataset used here (AI/LLM blo
 - **Domain-specific Q&A systems** (legal, medical, financial) — where relevance grading is critical, since acting on ungrounded or irrelevant context carries real risk
 
 ## Setup
-
-```bash
-pip install -r requirements.txt
-```
-
-Create a `.env` file in the project root:
+1. `pip install -r requirements.txt`
+2. Add your own `GROQ_API_KEY` to a `.env` file
+3. Run the notebook cell by cell
